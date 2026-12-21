@@ -4,7 +4,7 @@ const renderOptions = {
     layout: {
         type: HierarchyLayout.type
     },
-    elementsDraggable: false,
+    editable: false,
     edges: {
         anchor: [AnchorLocations.Bottom, AnchorLocations.Top],
         connector: {

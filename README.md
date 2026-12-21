@@ -1,14 +1,9 @@
-# Neighbourhood Views
+# Neighbourhood Views in Svelte
 
-Multiple views of a dataset on a single page.
+Compare the relationships around one selected node.
 
-For a live demo see https://visuallyjs.com/demonstrations/neighbourhood-views
+Run `npm install` and `npm run dev` in this directory. Open the address printed by Vite. Run `npm run build` for a production build and `npm run preview` to serve it locally.
 
-## Installation/Getting Started
+Select a node to centre it and see its neighbours in the surrounding diagrams.
 
-1. Clone this repo
-2. `npm install`
-3. `npm run dev`
-
-
-![Neighbourhood Views Screenshot](https://static.visuallyjs.com/img/app-card/neighbourhood-views-2400.png)
+See the [implementation guide](ABOUT.md) for the data model, source files and extension points.
