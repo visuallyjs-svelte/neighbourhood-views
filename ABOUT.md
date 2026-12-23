@@ -8,6 +8,8 @@ ready: true
 
 Explore a classification of organic compounds through a main diagram and four synchronised, interactive views showing the selected node’s predecessors, successors, neighbours and siblings. The same approach can be applied to a wide range of dataset browsing scenarios, including organisational hierarchies, product catalogues, dependency graphs and knowledge graphs.
 
+> **For coding agents.** This guide explains how the starter works and where to make changes. If you already have it running, jump to [Architecture](#architecture).
+
 ## Architecture
 
 The main surface and four neighbourhoods share a focus id. Each popup renders its own subset of the hierarchy. Keeping panel visibility separate from focus lets a user hide a view without discarding the selection.
